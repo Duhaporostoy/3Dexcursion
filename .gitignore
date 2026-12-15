@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.log
+
+# Keep camera originals and local previews outside the repository
+*.jpg
+*.jpeg
+*.heic
+*.png
+*.webp
+!public/[012].webp
+!public/[012]-small.webp
+*.docx
+*.pdf

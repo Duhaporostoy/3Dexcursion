@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Виртуальная экскурсия по МИИГАиК</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="globe.svg">
+<script defer src="icons.js"></script><script defer src="plans/bounds.js"></script>
+<script defer src="viewer.js"></script><script defer src="app.js"></script><script defer src="map.js"></script>
+</head>
+<body>
+<canvas aria-label="Интерактивная панорама. Стрелки поворачивают камеру, пробел скрывает элементы управления."></canvas>
+<div class="shade"></div>
+<header>
+<div class="brand"><img src="globe.svg" alt="">МИИГАиК</div>
+<button id="route" class="glass" aria-label="Карта" data-icon="Map">Карта</button>
+<button id="more" class="glass" aria-label="Ещё" aria-controls="menu" aria-expanded="false" data-icon="Ellipsis"></button>
+<aside id="menu" hidden>
+<div class="zoom">
+<button id="minus" aria-label="Отдалить" data-icon="Minus"></button>
+<button id="reset" aria-label="Исходный ракурс">100%</button>
+<button id="plus" aria-label="Приблизить" data-icon="Plus"></button>
+</div>
+<button id="full" data-icon="Maximize">На весь экран</button>
+<button id="rotate" aria-pressed="false" data-icon="Rotate3d">Автоповорот</button>
+<button id="clean" data-icon="EyeOff">Скрыть интерфейс</button>
+<button id="share" data-icon="Share2">Поделиться</button>
+<button id="import" data-icon="ImagePlus">Открыть фото 360°</button>
+<button id="help" data-icon="CircleHelp">Управление</button>
+</aside>
+</header>
+<input hidden id="file" type="file" accept="image/jpeg,image/png,image/webp">
+<div id="markers"></div>
+<footer>
+<div><button id="about" aria-label="О локации"><h1></h1><span data-icon="Info"></span></button>
+<button id="num"></button></div>
+<nav aria-label="Перейти к другой панораме"></nav>
+</footer>
+<div id="notice" role="status">Загружаем панораму…</div>
+<dialog><button id="close" aria-label="Закрыть" data-icon="X"></button><article></article></dialog>
+</body></html>

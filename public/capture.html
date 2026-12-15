@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Съёмка 360° · МИИГАиК</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:32px 20px 70px;max-width:680px;color:#14233c;font:16px/1.53 system-ui,sans-serif}
+h1,h2{letter-spacing:-.04em;line-height:1.12}h1{font-size:clamp(28px,6vw,42px);margin:8px 0 15px}h2{font-size:22px;margin:32px 0 12px}
+small,a{color:#1e54ba}small{font-weight:700;letter-spacing:1.5px}p{margin:8px 0 16px}
+li{margin:7px 0}ol{padding-left:22px}
+section{padding:18px;border-radius:20px;background:#eef4fd}
+label{display:flex;align-items:center;gap:12px;padding:12px 0;cursor:pointer;border-bottom:1px solid #d5e0f0}
+input{width:21px;height:21px;accent-color:#2460db;flex:none;margin:0}label:has(:checked){color:#50708e;text-decoration:line-through}
+summary{cursor:pointer;font-weight:650}details{margin:15px 0}details p{margin:8px 0;color:#405572}
+button{color:#1854c4;background:white;border:0;border-radius:20px;padding:9px 16px;font:inherit;cursor:pointer}
+aside{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+@media print{body{font-size:12px;padding:0}button{display:none}h2{margin-top:15px}label{padding:5px}}
+</style>
+<small>МИИГАиК · ВИРТУАЛЬНАЯ ЭКСКУРСИЯ</small>
+<h1>Как снять полную сферу</h1>
+<p>Одна точка обзора — одна папка. Запишите корпус, этаж, номер аудитории и направление первого кадра. Отметьте место на плане. Так проще совместить панораму с картой.</p>
+<h2>Перед первым кадром</h2>
+<ol>
+<li>Выберите время без посетителей. Проверьте зеркала, мониторы и отражения в окнах. Уберите из кадра личные данные.</li>
+<li>Закрепите камеру вертикально на высоте около 1,5 м. Отступите от столов и дверных косяков. Отключите вспышку, печать даты и фильтры.</li>
+<li>Совместите ближний край двери с дальней вертикалью. Поверните камеру в обе стороны. Если края разъезжаются, отрегулируйте сдвиг на панорамной головке. При наклоне камеры объектив тоже должен оставаться над той же точкой.</li>
+</ol>
+<details open><summary>iPhone</summary><p>Обычное «Фото», 4:3, основная камера 1×. Удерживайте палец на объекте средней яркости до фиксации экспозиции и фокуса. Проверьте светлые окна. Не меняйте объектив. Без штатива держите выбранный объектив над отметкой на полу и обходите его маленькими шагами. Начните с одной пробной локации.</p></details>
+<details open><summary>Фотоаппарат</summary><p>Для наилучшей детализации используйте штатив и двухосевую панорамную головку. Выберите широкий угол, полное разрешение сенсора и RAW, если он доступен. Зафиксируйте фокус, баланс белого и экспозицию, используйте низкое ISO и таймер. При обработке примените одинаковые настройки ко всей серии.</p></details>
+<details><summary>Камера 360°</summary><p>Установите её вертикально на тонкую стойку. Выберите сферическое фото максимального разрешения. Направьте одну линзу на важный объект, чтобы он не попал на стык. Запустите съёмку с задержкой и выйдите из кадра. Проверьте шов и пол у стойки. Экспортируйте полную развёртку 2:1.</p></details>
+<h2>Чек-лист одной точки</h2>
+<p>Пример для объектива примерно 24–28 мм в полнокадровом эквиваленте, камера вертикально. В каждом ряду поворот на 30° между кадрами, всегда в одну сторону. Проверяйте перекрытие около 35–50% по горизонтали и между рядами. При узком угле снимайте чаще.</p>
+<section>
+<label><input type="checkbox">12 кадров по горизонту</label>
+<label><input type="checkbox">12 кадров под углом 45° вверх</label>
+<label><input type="checkbox">12 кадров под углом 45° вниз</label>
+<label><input type="checkbox">1 кадр строго вверх, в зенит</label>
+<label><input type="checkbox">1 кадр строго вниз, в надир</label>
+<label><input type="checkbox">Дополнительный кадр пола без штатива для ретуши</label>
+<label><input type="checkbox">Проверены резкость, углы, перекрытие первого и последнего кадров каждого ряда</label>
+<aside><strong id="count" aria-live="polite"></strong><button>Сбросить</button></aside>
+</section>
+<h2>После съёмки</h2>
+<p>Сохраните оригиналы с EXIF без сжатия мессенджером. Для склейки подойдут Hugin или PTGui. Выберите равнопромежуточную сферическую проекцию (equirectangular) 360° × 180°. Проверьте вертикали, потолок и место штатива. Для веб-просмотра подойдёт JPEG 8192 × 4096, если разрешение исходников позволяет.</p>
+<p>В экскурсии откройте «…» → «Открыть фото 360°». Проверьте все стороны и оба полюса до съёмки остальных помещений.</p>
+<p><a href="https://support.apple.com/ru-ru/guide/iphone/iph7e06402b4/ios">Камера iPhone</a> · <a href="https://ptgui.com/faq">Сферическая съёмка в PTGui</a> · <a href="https://ptgui.com/cullman_noparallax.pdf">Настройка панорамной головки</a></p>
+<script>
+const boxes=[...document.querySelectorAll('input')]
+function update(){document.querySelector('#count').textContent=boxes.filter(b=>b.checked).length+' из '+boxes.length}
+document.onchange=update
+document.querySelector('button').onclick=()=>{boxes.forEach(b=>b.checked=false);update()}
+update()
+</script></html>
